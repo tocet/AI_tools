@@ -1,0 +1,5 @@
+1. Interfejs streamlit
+2. Baza RAG - zbudowana na podstawie min. 3 plików txt.
+3. Wybór modelu odpowiedniego do danych. Sugestia - dane w języku EN model Qwen; dane w języku PL Bielik/PLLuM. Modele nie większe niż 4B.
+4. Środowisko uruchomieniowe - Ollama.
+5. Możliwość odpytywania bazy RAG.
